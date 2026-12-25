@@ -1,0 +1,19 @@
+{
+  "name": "instagram-reels-video-extractor",
+  "version": "1.0.0",
+  "description": "Standalone Instagram Reels and video extractor engine (Node.js + TypeScript, powered by yt-dlp). Resolves public Reels, video, photo and carousel posts into direct media URLs.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "main": "./src/instagram.ts",
+  "scripts": {
+    "example": "node examples/extract.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5"
+  }
+}
